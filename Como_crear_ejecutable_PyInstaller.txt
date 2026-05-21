@@ -1,0 +1,16 @@
+• Primero se debe tener el programa de Python terminado y funcionando correctamente antes de convertirlo en ejecutable.
+
+• Después, se instala PyInstaller desde la terminal o símbolo del sistema usando el comando de instalación correspondiente.
+
+• Luego, desde la terminal, se debe entrar a la carpeta donde está guardado el archivo de Python.
+
+• Una vez dentro de la carpeta, se ejecuta el comando de PyInstaller para comenzar la creación del archivo ejecutable.
+
+• El programa empezará a compilar y automáticamente creará varias carpetas y archivos necesarios para el proceso.
+
+• Cuando termine la compilación, el ejecutable se encontrará dentro de la carpeta llamada “dist”. Ese archivo es el que se puede compartir y ejecutar en otras computadoras.
+
+• También existen opciones adicionales, como crear un solo archivo ejecutable, ocultar la consola o agregar un icono personalizado.
+
+• Las carpetas temporales que se generan durante el proceso pueden eliminarse después si ya no son necesarias.
+
